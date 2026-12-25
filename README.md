@@ -1,2 +1,2 @@
 # LittleSteps
-LittleSteps – An interactive early childhood learning application developed using Kotlin and Jetpack Compose, supporting SDG 4: Quality Education. Mobile Application Development e-Portfolio | UKM.
+LittleSteps — Small Steps, Big Discoveries. An interactive learning journey designed to make early childhood education fun, engaging and accessible.
